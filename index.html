@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const target = urlParams.get('url');
+            if (target) {
+                // Прямой редирект в приложение
+                window.location.href = "v2raytun://import/" + target;
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>Перенаправление в v2RayTun...</p>
+    <p><a href="javascript:location.reload()">Нажмите здесь, если приложение не открылось</a></p>
+</body>
+</html>
